@@ -12,7 +12,7 @@ require (
 	github.com/onsi/gomega v1.7.0
 	github.com/prometheus/procfs v0.0.6 // indirect
 	golang.org/x/net v0.0.0-20191112182307-2180aed22343 // indirect
-	golang.org/x/sys v0.0.0-20191112214154-59a1497f0cea // indirect
+	golang.org/x/sys v0.0.0-20220412211240-33da011f77ad // indirect
 	google.golang.org/appengine v1.6.5 // indirect
 	k8s.io/api v0.18.3
 	k8s.io/apimachinery v0.18.3
